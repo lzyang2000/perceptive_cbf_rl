@@ -8,6 +8,8 @@ Lizhi Yang, Junheng Li, Aaron D. Ames — Caltech AMBER Lab, 2026
 [[Video]](https://youtu.be/Dcq5RWf62fw)
 [[Live demo]](https://lzyang2000.github.io/perceptive_cbf_rl/demo/)
 
+**Update (2026-12-29)** — Download the [STEP file for the G1’s 20° head camera mount](deploy/cad/g1_head_camera_mount.step) (AP242, millimeters).
+
 Training pipeline, benchmark, and hardware deployment stack for PAC-MAN: a Unitree G1
 humanoid that dodges thrown balls using only a head-mounted depth camera, trained
 with control-barrier-function (CBF) safety rewards and an adversarial motion prior
